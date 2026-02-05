@@ -1,0 +1,30 @@
+{
+  "name": "tai-gen",
+  "version": "1.0.0",
+  "description": "CLI tool for generating images using Together AI",
+  "main": "dist/index.js",
+  "bin": {
+    "tai-gen": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "npx tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "image-generation",
+    "together-ai",
+    "ai",
+    "images"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "together-ai": "^0.33.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3"
+  }
+}
